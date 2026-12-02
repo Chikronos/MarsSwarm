@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "turns": 500,
+  "policy": "pomdp",
+  "gamma": 0.9,
+  "coordination": true,
+  "reward": 3738.3,
+  "discounted_reward": -46.123,
+  "relayed_scans": 335,
+  "contract_messages": 606,
+  "duplicate_drills": 0,
+  "joins": 0,
+  "departures": 0,
+  "awards": 13,
+  "scans": 335,
+  "cells_scanned": 220,
+  "coverage_pct": 55.0,
+  "extracted": {
+    "hielo": 192,
+    "mineral": 222
+  },
+  "processed": {
+    "hielo": 192,
+    "mineral": 222
+  },
+  "remaining": {
+    "hielo": 356,
+    "mineral": 297
+  },
+  "false_drills": 1,
+  "messages_delivered": 8993,
+  "energy_used": 6801.4,
+  "mean_entropy_scanned_bits": 0.09412,
+  "active_robots": 7,
+  "temperature": -58.56,
+  "pressure": 0.984,
+  "terraforming_pct": 69.0,
+  "turns_with_storms": 398,
+  "mean_storm_coverage_pct": 8.11
+}

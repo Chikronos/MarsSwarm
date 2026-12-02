@@ -1,0 +1,12 @@
+reactive: 30/330
+mdp: 60/330
+bayes: 90/330
+pomdp: 120/330
+gamma_05: 150/330
+gamma_099: 180/330
+sensor_60: 210/330
+sensor_95: 240/330
+storm_25: 270/330
+no_coord: 300/330
+dynamic: 330/330
+Finalizado

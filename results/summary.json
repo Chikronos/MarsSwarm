@@ -1,0 +1,596 @@
+{
+  "reactive": {
+    "reward": {
+      "mean": 475.5133,
+      "sd": 1387.477
+    },
+    "discounted_reward": {
+      "mean": -64.3353,
+      "sd": 29.9913
+    },
+    "processed_total": {
+      "mean": 282.5333,
+      "sd": 83.6482
+    },
+    "false_drills": {
+      "mean": 24.1,
+      "sd": 6.0932
+    },
+    "energy_used": {
+      "mean": 7040.3233,
+      "sd": 231.9548
+    },
+    "terraforming_pct": {
+      "mean": 46.3444,
+      "sd": 13.0632
+    },
+    "coverage_pct": {
+      "mean": 56.9917,
+      "sd": 5.1539
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.0001,
+      "sd": 0.0003
+    },
+    "active_robots": {
+      "mean": 6.9667,
+      "sd": 0.1826
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 34.3333,
+      "sd": 4.1217
+    },
+    "decision_ms": {
+      "mean": 0.1859,
+      "sd": 0.025
+    },
+    "contract_messages": {
+      "mean": 8331.3333,
+      "sd": 1265.871
+    }
+  },
+  "mdp": {
+    "reward": {
+      "mean": -2232.6125,
+      "sd": 305.3691
+    },
+    "discounted_reward": {
+      "mean": -45.6839,
+      "sd": 3.7344
+    },
+    "processed_total": {
+      "mean": 6.3667,
+      "sd": 20.3834
+    },
+    "false_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "energy_used": {
+      "mean": 5580.415,
+      "sd": 91.8655
+    },
+    "terraforming_pct": {
+      "mean": 1.0611,
+      "sd": 3.3973
+    },
+    "coverage_pct": {
+      "mean": 57.375,
+      "sd": 2.7767
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.2139,
+      "sd": 0.0178
+    },
+    "active_robots": {
+      "mean": 6.9667,
+      "sd": 0.1826
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 0.1667,
+      "sd": 0.5921
+    },
+    "decision_ms": {
+      "mean": 0.1617,
+      "sd": 0.0345
+    },
+    "contract_messages": {
+      "mean": 5.8,
+      "sd": 20.3307
+    }
+  },
+  "bayes": {
+    "reward": {
+      "mean": 3452.3433,
+      "sd": 1915.7758
+    },
+    "discounted_reward": {
+      "mean": -43.0128,
+      "sd": 8.4703
+    },
+    "processed_total": {
+      "mean": 390.9667,
+      "sd": 125.4535
+    },
+    "false_drills": {
+      "mean": 0.4667,
+      "sd": 0.6288
+    },
+    "energy_used": {
+      "mean": 6691.4867,
+      "sd": 349.7728
+    },
+    "terraforming_pct": {
+      "mean": 63.9777,
+      "sd": 20.1339
+    },
+    "coverage_pct": {
+      "mean": 54.125,
+      "sd": 6.8954
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.1014,
+      "sd": 0.0086
+    },
+    "active_robots": {
+      "mean": 6.9333,
+      "sd": 0.2537
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 12.2333,
+      "sd": 3.4209
+    },
+    "decision_ms": {
+      "mean": 0.1797,
+      "sd": 0.0164
+    },
+    "contract_messages": {
+      "mean": 562.0667,
+      "sd": 227.2433
+    }
+  },
+  "pomdp": {
+    "reward": {
+      "mean": 2995.0442,
+      "sd": 1855.1427
+    },
+    "discounted_reward": {
+      "mean": -43.2619,
+      "sd": 8.1283
+    },
+    "processed_total": {
+      "mean": 361.1667,
+      "sd": 120.648
+    },
+    "false_drills": {
+      "mean": 0.8,
+      "sd": 0.9613
+    },
+    "energy_used": {
+      "mean": 6612.0167,
+      "sd": 315.3629
+    },
+    "terraforming_pct": {
+      "mean": 58.8056,
+      "sd": 19.0774
+    },
+    "coverage_pct": {
+      "mean": 54.1583,
+      "sd": 6.7218
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.0999,
+      "sd": 0.0098
+    },
+    "active_robots": {
+      "mean": 6.9667,
+      "sd": 0.1826
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 11.5667,
+      "sd": 3.2977
+    },
+    "decision_ms": {
+      "mean": 0.1687,
+      "sd": 0.0239
+    },
+    "contract_messages": {
+      "mean": 534.4,
+      "sd": 273.9637
+    }
+  },
+  "gamma_05": {
+    "reward": {
+      "mean": 3156.3583,
+      "sd": 1902.5332
+    },
+    "discounted_reward": {
+      "mean": -10.1277,
+      "sd": 0.1612
+    },
+    "processed_total": {
+      "mean": 371.0333,
+      "sd": 124.8943
+    },
+    "false_drills": {
+      "mean": 0.4,
+      "sd": 0.6215
+    },
+    "energy_used": {
+      "mean": 6647.5833,
+      "sd": 314.4999
+    },
+    "terraforming_pct": {
+      "mean": 61.0222,
+      "sd": 20.4657
+    },
+    "coverage_pct": {
+      "mean": 54.5083,
+      "sd": 6.6126
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.1041,
+      "sd": 0.0102
+    },
+    "active_robots": {
+      "mean": 6.9667,
+      "sd": 0.1826
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 11.7,
+      "sd": 3.2179
+    },
+    "decision_ms": {
+      "mean": 0.1694,
+      "sd": 0.0131
+    },
+    "contract_messages": {
+      "mean": 514.3333,
+      "sd": 222.7707
+    }
+  },
+  "gamma_099": {
+    "reward": {
+      "mean": 2906.3733,
+      "sd": 2147.6867
+    },
+    "discounted_reward": {
+      "mean": 333.7108,
+      "sd": 464.4806
+    },
+    "processed_total": {
+      "mean": 352.5,
+      "sd": 140.5552
+    },
+    "false_drills": {
+      "mean": 0.1333,
+      "sd": 0.3457
+    },
+    "energy_used": {
+      "mean": 6556.32,
+      "sd": 360.7145
+    },
+    "terraforming_pct": {
+      "mean": 55.8777,
+      "sd": 19.9296
+    },
+    "coverage_pct": {
+      "mean": 53.5833,
+      "sd": 6.647
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.0966,
+      "sd": 0.0111
+    },
+    "active_robots": {
+      "mean": 7,
+      "sd": 0.0
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 11.1,
+      "sd": 3.8088
+    },
+    "decision_ms": {
+      "mean": 0.1632,
+      "sd": 0.0178
+    },
+    "contract_messages": {
+      "mean": 487.4,
+      "sd": 247.46
+    }
+  },
+  "sensor_60": {
+    "reward": {
+      "mean": -2326.52,
+      "sd": 38.7288
+    },
+    "discounted_reward": {
+      "mean": -46.2435,
+      "sd": 2.3759
+    },
+    "processed_total": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "false_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "energy_used": {
+      "mean": 5564.63,
+      "sd": 80.475
+    },
+    "terraforming_pct": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "coverage_pct": {
+      "mean": 57.3833,
+      "sd": 2.7099
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.2787,
+      "sd": 0.0144
+    },
+    "active_robots": {
+      "mean": 6.9667,
+      "sd": 0.1826
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "decision_ms": {
+      "mean": 0.1569,
+      "sd": 0.0212
+    },
+    "contract_messages": {
+      "mean": 0,
+      "sd": 0.0
+    }
+  },
+  "sensor_95": {
+    "reward": {
+      "mean": 4882.1583,
+      "sd": 1526.3452
+    },
+    "discounted_reward": {
+      "mean": -40.976,
+      "sd": 10.7125
+    },
+    "processed_total": {
+      "mean": 486.1333,
+      "sd": 99.0568
+    },
+    "false_drills": {
+      "mean": 0.3667,
+      "sd": 0.7184
+    },
+    "energy_used": {
+      "mean": 6979.545,
+      "sd": 310.5763
+    },
+    "terraforming_pct": {
+      "mean": 76.4166,
+      "sd": 14.122
+    },
+    "coverage_pct": {
+      "mean": 55.4583,
+      "sd": 5.9838
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.0227,
+      "sd": 0.0046
+    },
+    "active_robots": {
+      "mean": 6.9333,
+      "sd": 0.2537
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 15.2667,
+      "sd": 2.8879
+    },
+    "decision_ms": {
+      "mean": 0.1776,
+      "sd": 0.0203
+    },
+    "contract_messages": {
+      "mean": 889.7667,
+      "sd": 392.3218
+    }
+  },
+  "storm_25": {
+    "reward": {
+      "mean": 2123.5517,
+      "sd": 1712.2439
+    },
+    "discounted_reward": {
+      "mean": -44.4679,
+      "sd": 8.2557
+    },
+    "processed_total": {
+      "mean": 310.4,
+      "sd": 115.4471
+    },
+    "false_drills": {
+      "mean": 0.6,
+      "sd": 0.724
+    },
+    "energy_used": {
+      "mean": 6665.6667,
+      "sd": 416.7027
+    },
+    "terraforming_pct": {
+      "mean": 51.1445,
+      "sd": 18.8626
+    },
+    "coverage_pct": {
+      "mean": 53.45,
+      "sd": 3.0895
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.1096,
+      "sd": 0.0112
+    },
+    "active_robots": {
+      "mean": 6.8,
+      "sd": 0.4842
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 10.3333,
+      "sd": 3.5461
+    },
+    "decision_ms": {
+      "mean": 0.1856,
+      "sd": 0.0356
+    },
+    "contract_messages": {
+      "mean": 436.7,
+      "sd": 205.7883
+    }
+  },
+  "no_coord": {
+    "reward": {
+      "mean": 3399.8192,
+      "sd": 1892.0654
+    },
+    "discounted_reward": {
+      "mean": -40.123,
+      "sd": 15.847
+    },
+    "processed_total": {
+      "mean": 393.8667,
+      "sd": 123.8087
+    },
+    "false_drills": {
+      "mean": 2.0333,
+      "sd": 1.6501
+    },
+    "energy_used": {
+      "mean": 6787.495,
+      "sd": 342.5563
+    },
+    "terraforming_pct": {
+      "mean": 62.7277,
+      "sd": 19.014
+    },
+    "coverage_pct": {
+      "mean": 53.55,
+      "sd": 6.709
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.0989,
+      "sd": 0.0096
+    },
+    "active_robots": {
+      "mean": 7,
+      "sd": 0.0
+    },
+    "duplicate_drills": {
+      "mean": 18.3,
+      "sd": 8.2677
+    },
+    "awards": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "decision_ms": {
+      "mean": 0.1902,
+      "sd": 0.0225
+    },
+    "contract_messages": {
+      "mean": 0,
+      "sd": 0.0
+    }
+  },
+  "dynamic": {
+    "reward": {
+      "mean": 3150.2925,
+      "sd": 1792.1536
+    },
+    "discounted_reward": {
+      "mean": -43.2632,
+      "sd": 8.1284
+    },
+    "processed_total": {
+      "mean": 380.2,
+      "sd": 116.8038
+    },
+    "false_drills": {
+      "mean": 0.7,
+      "sd": 0.9523
+    },
+    "energy_used": {
+      "mean": 6896.615,
+      "sd": 322.5335
+    },
+    "terraforming_pct": {
+      "mean": 60.8222,
+      "sd": 17.8476
+    },
+    "coverage_pct": {
+      "mean": 51.7833,
+      "sd": 6.7994
+    },
+    "mean_entropy_scanned_bits": {
+      "mean": 0.1078,
+      "sd": 0.0117
+    },
+    "active_robots": {
+      "mean": 7,
+      "sd": 0.0
+    },
+    "duplicate_drills": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "awards": {
+      "mean": 13.2667,
+      "sd": 3.9211
+    },
+    "decision_ms": {
+      "mean": 0.1731,
+      "sd": 0.0235
+    },
+    "contract_messages": {
+      "mean": 709.7,
+      "sd": 353.4976
+    }
+  }
+}
